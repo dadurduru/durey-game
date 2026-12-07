@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://ch8cwgvu1l6o5"
+path="res://.godot/imported/snow-detail-crystal-large.obj-10f1ec6c235bd6670dfc5fcb75f0cf9e.mesh"
+
+[deps]
+
+files=["res://.godot/imported/snow-detail-crystal-large.obj-10f1ec6c235bd6670dfc5fcb75f0cf9e.mesh"]
+
+source_file="res://assets/kenney_tower-defense-kit/Models/OBJ format/snow-detail-crystal-large.obj"
+dest_files=["res://.godot/imported/snow-detail-crystal-large.obj-10f1ec6c235bd6670dfc5fcb75f0cf9e.mesh", "res://.godot/imported/snow-detail-crystal-large.obj-10f1ec6c235bd6670dfc5fcb75f0cf9e.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

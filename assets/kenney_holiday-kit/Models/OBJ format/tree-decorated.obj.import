@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://7r2r3brem4ug"
+path="res://.godot/imported/tree-decorated.obj-8056ea90998078ff0d624f909266081f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/tree-decorated.obj-8056ea90998078ff0d624f909266081f.mesh"]
+
+source_file="res://assets/kenney_holiday-kit/Models/OBJ format/tree-decorated.obj"
+dest_files=["res://.godot/imported/tree-decorated.obj-8056ea90998078ff0d624f909266081f.mesh", "res://.godot/imported/tree-decorated.obj-8056ea90998078ff0d624f909266081f.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

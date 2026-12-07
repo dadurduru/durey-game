@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://br01jpbdadbk6"
+path="res://.godot/imported/snow-tile-straight-slope-large.obj-911bf2731e4a996cb0e7fbf6e52d21ce.mesh"
+
+[deps]
+
+files=["res://.godot/imported/snow-tile-straight-slope-large.obj-911bf2731e4a996cb0e7fbf6e52d21ce.mesh"]
+
+source_file="res://assets/kenney_tower-defense-kit/Models/OBJ format/snow-tile-straight-slope-large.obj"
+dest_files=["res://.godot/imported/snow-tile-straight-slope-large.obj-911bf2731e4a996cb0e7fbf6e52d21ce.mesh", "res://.godot/imported/snow-tile-straight-slope-large.obj-911bf2731e4a996cb0e7fbf6e52d21ce.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

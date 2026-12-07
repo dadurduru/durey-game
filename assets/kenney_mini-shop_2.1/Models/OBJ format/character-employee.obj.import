@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cjwrveekmetj6"
+path="res://.godot/imported/character-employee.obj-cab948ab07c52472a1d717f2c95f2cdb.mesh"
+
+[deps]
+
+files=["res://.godot/imported/character-employee.obj-cab948ab07c52472a1d717f2c95f2cdb.mesh"]
+
+source_file="res://assets/kenney_mini-shop_2.1/Models/OBJ format/character-employee.obj"
+dest_files=["res://.godot/imported/character-employee.obj-cab948ab07c52472a1d717f2c95f2cdb.mesh", "res://.godot/imported/character-employee.obj-cab948ab07c52472a1d717f2c95f2cdb.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

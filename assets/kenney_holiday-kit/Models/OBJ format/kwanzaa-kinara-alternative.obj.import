@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cpc1rdx8qqyci"
+path="res://.godot/imported/kwanzaa-kinara-alternative.obj-93cc37e2e67b749bade4a1bb91b95a5d.mesh"
+
+[deps]
+
+files=["res://.godot/imported/kwanzaa-kinara-alternative.obj-93cc37e2e67b749bade4a1bb91b95a5d.mesh"]
+
+source_file="res://assets/kenney_holiday-kit/Models/OBJ format/kwanzaa-kinara-alternative.obj"
+dest_files=["res://.godot/imported/kwanzaa-kinara-alternative.obj-93cc37e2e67b749bade4a1bb91b95a5d.mesh", "res://.godot/imported/kwanzaa-kinara-alternative.obj-93cc37e2e67b749bade4a1bb91b95a5d.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b1t4av55lbddf"
+path="res://.godot/imported/roof-slanted-corner-c.obj-691eb1aec8f4d5bc4b70e85bd593fc2d.mesh"
+
+[deps]
+
+files=["res://.godot/imported/roof-slanted-corner-c.obj-691eb1aec8f4d5bc4b70e85bd593fc2d.mesh"]
+
+source_file="res://assets/kenney_modular-buildings/Models/OBJ format/roof-slanted-corner-c.obj"
+dest_files=["res://.godot/imported/roof-slanted-corner-c.obj-691eb1aec8f4d5bc4b70e85bd593fc2d.mesh", "res://.godot/imported/roof-slanted-corner-c.obj-691eb1aec8f4d5bc4b70e85bd593fc2d.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

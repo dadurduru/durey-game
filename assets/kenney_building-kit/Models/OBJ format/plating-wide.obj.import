@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://c7uf442tx2gsd"
+path="res://.godot/imported/plating-wide.obj-29af6b34147c4d058e54a9f1fb93d4ce.mesh"
+
+[deps]
+
+files=["res://.godot/imported/plating-wide.obj-29af6b34147c4d058e54a9f1fb93d4ce.mesh"]
+
+source_file="res://assets/kenney_building-kit/Models/OBJ format/plating-wide.obj"
+dest_files=["res://.godot/imported/plating-wide.obj-29af6b34147c4d058e54a9f1fb93d4ce.mesh", "res://.godot/imported/plating-wide.obj-29af6b34147c4d058e54a9f1fb93d4ce.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

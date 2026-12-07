@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://c3t8i2c161d5o"
+path="res://.godot/imported/wall-window-wide-round.obj-358e7b56088fc37d066a753d3a34f951.mesh"
+
+[deps]
+
+files=["res://.godot/imported/wall-window-wide-round.obj-358e7b56088fc37d066a753d3a34f951.mesh"]
+
+source_file="res://assets/kenney_building-kit/Models/OBJ format/wall-window-wide-round.obj"
+dest_files=["res://.godot/imported/wall-window-wide-round.obj-358e7b56088fc37d066a753d3a34f951.mesh", "res://.godot/imported/wall-window-wide-round.obj-358e7b56088fc37d066a753d3a34f951.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

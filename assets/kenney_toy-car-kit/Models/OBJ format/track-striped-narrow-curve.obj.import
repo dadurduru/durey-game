@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://napxs5577jrg"
+path="res://.godot/imported/track-striped-narrow-curve.obj-704f3595edd16d4d60a648c9b2bfd971.mesh"
+
+[deps]
+
+files=["res://.godot/imported/track-striped-narrow-curve.obj-704f3595edd16d4d60a648c9b2bfd971.mesh"]
+
+source_file="res://assets/kenney_toy-car-kit/Models/OBJ format/track-striped-narrow-curve.obj"
+dest_files=["res://.godot/imported/track-striped-narrow-curve.obj-704f3595edd16d4d60a648c9b2bfd971.mesh", "res://.godot/imported/track-striped-narrow-curve.obj-704f3595edd16d4d60a648c9b2bfd971.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

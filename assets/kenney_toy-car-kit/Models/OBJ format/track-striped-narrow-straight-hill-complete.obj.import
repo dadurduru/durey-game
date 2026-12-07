@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cc6my2ob1e2sw"
+path="res://.godot/imported/track-striped-narrow-straight-hill-complete.obj-89c9fa6642cc8fe7e9ba52140fbb600f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/track-striped-narrow-straight-hill-complete.obj-89c9fa6642cc8fe7e9ba52140fbb600f.mesh"]
+
+source_file="res://assets/kenney_toy-car-kit/Models/OBJ format/track-striped-narrow-straight-hill-complete.obj"
+dest_files=["res://.godot/imported/track-striped-narrow-straight-hill-complete.obj-89c9fa6642cc8fe7e9ba52140fbb600f.mesh", "res://.godot/imported/track-striped-narrow-straight-hill-complete.obj-89c9fa6642cc8fe7e9ba52140fbb600f.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

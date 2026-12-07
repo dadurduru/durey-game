@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b2vwnu2y2q5pt"
+path="res://.godot/imported/snow-tile-hill.obj-bcfa3fdb18d13f3750ec3f9f5ef52947.mesh"
+
+[deps]
+
+files=["res://.godot/imported/snow-tile-hill.obj-bcfa3fdb18d13f3750ec3f9f5ef52947.mesh"]
+
+source_file="res://assets/kenney_tower-defense-kit/Models/OBJ format/snow-tile-hill.obj"
+dest_files=["res://.godot/imported/snow-tile-hill.obj-bcfa3fdb18d13f3750ec3f9f5ef52947.mesh", "res://.godot/imported/snow-tile-hill.obj-bcfa3fdb18d13f3750ec3f9f5ef52947.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dam7sk1saoy1m"
+path="res://.godot/imported/enemy-ufo-a.obj-0849dda4cf1831fa790344033fbe6bfd.mesh"
+
+[deps]
+
+files=["res://.godot/imported/enemy-ufo-a.obj-0849dda4cf1831fa790344033fbe6bfd.mesh"]
+
+source_file="res://assets/kenney_tower-defense-kit/Models/OBJ format/enemy-ufo-a.obj"
+dest_files=["res://.godot/imported/enemy-ufo-a.obj-0849dda4cf1831fa790344033fbe6bfd.mesh", "res://.godot/imported/enemy-ufo-a.obj-0849dda4cf1831fa790344033fbe6bfd.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

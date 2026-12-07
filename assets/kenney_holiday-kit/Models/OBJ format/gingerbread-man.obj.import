@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cgf4ckrnrey2p"
+path="res://.godot/imported/gingerbread-man.obj-2a89b97624d664ec652fed58462e351f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/gingerbread-man.obj-2a89b97624d664ec652fed58462e351f.mesh"]
+
+source_file="res://assets/kenney_holiday-kit/Models/OBJ format/gingerbread-man.obj"
+dest_files=["res://.godot/imported/gingerbread-man.obj-2a89b97624d664ec652fed58462e351f.mesh", "res://.godot/imported/gingerbread-man.obj-2a89b97624d664ec652fed58462e351f.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

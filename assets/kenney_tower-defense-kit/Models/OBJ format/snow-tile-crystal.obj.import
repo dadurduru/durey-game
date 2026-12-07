@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://djg13rl4yv3a8"
+path="res://.godot/imported/snow-tile-crystal.obj-47b2e07d98f26fe19f9facde6d10c28f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/snow-tile-crystal.obj-47b2e07d98f26fe19f9facde6d10c28f.mesh"]
+
+source_file="res://assets/kenney_tower-defense-kit/Models/OBJ format/snow-tile-crystal.obj"
+dest_files=["res://.godot/imported/snow-tile-crystal.obj-47b2e07d98f26fe19f9facde6d10c28f.mesh", "res://.godot/imported/snow-tile-crystal.obj-47b2e07d98f26fe19f9facde6d10c28f.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

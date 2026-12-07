@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://gn1i2r0faofb"
+path="res://.godot/imported/stairsOpen.obj-23f12c225a63a542fd29210bf64f492b.mesh"
+
+[deps]
+
+files=["res://.godot/imported/stairsOpen.obj-23f12c225a63a542fd29210bf64f492b.mesh"]
+
+source_file="res://assets/kenney_furniture-kit/Models/OBJ format/stairsOpen.obj"
+dest_files=["res://.godot/imported/stairsOpen.obj-23f12c225a63a542fd29210bf64f492b.mesh", "res://.godot/imported/stairsOpen.obj-23f12c225a63a542fd29210bf64f492b.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

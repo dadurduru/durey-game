@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://gq3u041ae5sv"
+path="res://.godot/imported/building-sample-tower-b.obj-0e2e60e13dd91ede0de827b89855dc1b.mesh"
+
+[deps]
+
+files=["res://.godot/imported/building-sample-tower-b.obj-0e2e60e13dd91ede0de827b89855dc1b.mesh"]
+
+source_file="res://assets/kenney_modular-buildings/Models/OBJ format/building-sample-tower-b.obj"
+dest_files=["res://.godot/imported/building-sample-tower-b.obj-0e2e60e13dd91ede0de827b89855dc1b.mesh", "res://.godot/imported/building-sample-tower-b.obj-0e2e60e13dd91ede0de827b89855dc1b.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

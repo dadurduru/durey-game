@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bexu1vpxim015"
+path="res://.godot/imported/rugDoormat.obj-2085796e31500f7df303f403499f808e.mesh"
+
+[deps]
+
+files=["res://.godot/imported/rugDoormat.obj-2085796e31500f7df303f403499f808e.mesh"]
+
+source_file="res://assets/kenney_furniture-kit/Models/OBJ format/rugDoormat.obj"
+dest_files=["res://.godot/imported/rugDoormat.obj-2085796e31500f7df303f403499f808e.mesh", "res://.godot/imported/rugDoormat.obj-2085796e31500f7df303f403499f808e.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

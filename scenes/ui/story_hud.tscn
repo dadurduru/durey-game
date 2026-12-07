@@ -1,0 +1,115 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/story_hud.gd" id="1_story_hud"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0.08, 0.1, 0.16, 0.86)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.95, 0.76, 0.42, 0.65)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0, 0, 0, 0.35)
+shadow_size = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_button"]
+bg_color = Color(0.93, 0.68, 0.28, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+
+[node name="StoryHUD" type="CanvasLayer"]
+script = ExtResource("1_story_hud")
+
+[node name="TitleBanner" type="MarginContainer" parent="."]
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 120.0
+grow_horizontal = 2
+mouse_filter = 2
+theme_override_constants/margin_top = 36
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TitleBanner"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="SubtitleLabel" type="Label" parent="TitleBanner/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.82, 0.48, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.6)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 16
+text = "BÖLÜM 1"
+horizontal_alignment = 1
+
+[node name="TitleLabel" type="Label" parent="TitleBanner/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.97, 0.97, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.7)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 3
+theme_override_font_sizes/font_size = 32
+text = "Odanın Sessizliği"
+horizontal_alignment = 1
+
+[node name="NarrationMargin" type="MarginContainer" parent="."]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -180.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+theme_override_constants/margin_left = 80
+theme_override_constants/margin_right = 80
+theme_override_constants/margin_bottom = 28
+
+[node name="NarrationPanel" type="PanelContainer" parent="NarrationMargin"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="MarginContainer" type="MarginContainer" parent="NarrationMargin/NarrationPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 18
+
+[node name="VBoxContainer" type="VBoxContainer" parent="NarrationMargin/NarrationPanel/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="NarrationLabel" type="Label" parent="NarrationMargin/NarrationPanel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95, 0.96, 1, 1)
+theme_override_font_sizes/font_size = 20
+text = "Hikaye metni..."
+autowrap_mode = 3
+
+[node name="ButtonsRow" type="HBoxContainer" parent="NarrationMargin/NarrationPanel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 2
+
+[node name="ReplayButton" type="Button" parent="NarrationMargin/NarrationPanel/MarginContainer/VBoxContainer/ButtonsRow"]
+layout_mode = 2
+text = "Animasyonu Tekrar İzle"
+
+[node name="ContinueButton" type="Button" parent="NarrationMargin/NarrationPanel/MarginContainer/VBoxContainer/ButtonsRow"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.1, 0.1, 0.15, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_button")
+text = "Devam Et →"
