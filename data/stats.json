@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "stats": {
+    "stress": {
+      "label": "Stres",
+      "min": 0,
+      "max": 100,
+      "higher_is_better": false
+    },
+    "self_esteem": {
+      "label": "Özsaygı",
+      "min": 0,
+      "max": 100,
+      "higher_is_better": true
+    },
+    "ally_trust": {
+      "label": "Empati / İlişki",
+      "min": 0,
+      "max": 100,
+      "higher_is_better": true
+    }
+  },
+  "choice_types": {
+    "passive": "Pasif",
+    "aggressive": "Agresif",
+    "assertive": "Atılgan"
+  }
+}

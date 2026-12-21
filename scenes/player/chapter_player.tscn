@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/player/chapter_player.gd" id="1_player"]
+
+[node name="ChapterPlayer" type="Node3D"]
+script = ExtResource("1_player")

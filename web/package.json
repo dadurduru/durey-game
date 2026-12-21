@@ -1,0 +1,18 @@
+{
+  "name": "durey-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Durey - 2D görsel roman tarzı oyun + yönetim paneli (Supabase, surge.sh)",
+  "scripts": {
+    "serve": "node tools/serve.mjs",
+    "test": "node tools/test.mjs",
+    "check": "node tools/check.mjs",
+    "shot": "node tools/shot.mjs",
+    "build": "node tools/build.mjs",
+    "deploy": "node tools/build.mjs && npx surge@0.58.1 ../dist dureygame.surge.sh"
+  },
+  "dependencies": {
+    "surge": "^0.59.0"
+  }
+}

@@ -1,0 +1,285 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/kenney_furniture-kit/Models/GLTF format/desk.glb" id="1_res"]
+
+[ext_resource type="PackedScene" path="res://assets/kenney_furniture-kit/Models/GLTF format/books.glb" id="2_res"]
+
+[ext_resource type="PackedScene" path="res://assets/kenney_furniture-kit/Models/GLTF format/laptop.glb" id="3_res"]
+
+[ext_resource type="PackedScene" path="res://assets/kenney_furniture-kit/Models/GLTF format/chair.glb" id="4_res"]
+
+[ext_resource type="PackedScene" path="res://assets/kenney_furniture-kit/Models/GLTF format/bookcaseClosedWide.glb" id="5_res"]
+
+[ext_resource type="PackedScene" path="res://assets/kenney_furniture-kit/Models/GLTF format/trashcan.glb" id="6_res"]
+
+[ext_resource type="PackedScene" path="res://assets/kenney_furniture-kit/Models/GLTF format/pottedPlant.glb" id="7_res"]
+
+[sub_resource type="ProceduralSkyMaterial" id="SkyMat"]
+
+[sub_resource type="Sky" id="Sky"]
+sky_material = SubResource("SkyMat")
+
+[sub_resource type="Environment" id="Env"]
+background_mode = 2
+sky = SubResource("Sky")
+ambient_light_source = 3
+ambient_light_energy = 0.9
+tonemap_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="Mat_floor"]
+albedo_color = Color(0.72, 0.66, 0.56, 1)
+roughness = 0.85
+
+[sub_resource type="StandardMaterial3D" id="Mat_wall_low"]
+albedo_color = Color(0.55, 0.7, 0.6, 1)
+roughness = 0.85
+
+[sub_resource type="StandardMaterial3D" id="Mat_wall_high"]
+albedo_color = Color(0.93, 0.9, 0.82, 1)
+roughness = 0.85
+
+[sub_resource type="StandardMaterial3D" id="Mat_board"]
+albedo_color = Color(0.1, 0.24, 0.18, 1)
+roughness = 0.85
+
+[sub_resource type="StandardMaterial3D" id="Mat_board_frame"]
+albedo_color = Color(0.55, 0.4, 0.25, 1)
+roughness = 0.85
+
+[sub_resource type="StandardMaterial3D" id="Mat_window"]
+albedo_color = Color(0.7, 0.85, 0.95, 1)
+roughness = 0.85
+emission_enabled = true
+emission = Color(0.75, 0.88, 1.0, 1)
+emission_energy_multiplier = 0.6
+
+[sub_resource type="StandardMaterial3D" id="Mat_ceiling"]
+albedo_color = Color(0.95, 0.95, 0.93, 1)
+roughness = 0.85
+
+[sub_resource type="BoxMesh" id="Box_Floor"]
+material = SubResource("Mat_floor")
+size = Vector3(9.0, 0.1, 9.0)
+
+[sub_resource type="BoxMesh" id="Box_Ceiling"]
+material = SubResource("Mat_ceiling")
+size = Vector3(9.0, 0.1, 9.0)
+
+[sub_resource type="BoxMesh" id="Box_WallLeftLow"]
+material = SubResource("Mat_wall_low")
+size = Vector3(0.1, 1.2, 9.0)
+
+[sub_resource type="BoxMesh" id="Box_WallLeftHigh"]
+material = SubResource("Mat_wall_high")
+size = Vector3(0.1, 1.8, 9.0)
+
+[sub_resource type="BoxMesh" id="Box_WallRightLow"]
+material = SubResource("Mat_wall_low")
+size = Vector3(0.1, 1.2, 9.0)
+
+[sub_resource type="BoxMesh" id="Box_WallRightHigh"]
+material = SubResource("Mat_wall_high")
+size = Vector3(0.1, 1.8, 9.0)
+
+[sub_resource type="BoxMesh" id="Box_WallBackLow"]
+material = SubResource("Mat_wall_low")
+size = Vector3(9.0, 1.2, 0.1)
+
+[sub_resource type="BoxMesh" id="Box_WallBackHigh"]
+material = SubResource("Mat_wall_high")
+size = Vector3(9.0, 1.8, 0.1)
+
+[sub_resource type="BoxMesh" id="Box_Window0"]
+material = SubResource("Mat_window")
+size = Vector3(0.05, 1.3, 1.6)
+
+[sub_resource type="BoxMesh" id="Box_Window1"]
+material = SubResource("Mat_window")
+size = Vector3(0.05, 1.3, 1.6)
+
+[sub_resource type="BoxMesh" id="Box_Window2"]
+material = SubResource("Mat_window")
+size = Vector3(0.05, 1.3, 1.6)
+
+[sub_resource type="BoxMesh" id="Box_BoardFrame"]
+material = SubResource("Mat_board_frame")
+size = Vector3(3.4, 1.4, 0.06)
+
+[sub_resource type="BoxMesh" id="Box_Board"]
+material = SubResource("Mat_board")
+size = Vector3(3.2, 1.2, 0.05)
+
+[node name="ClassroomSet" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Env")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.707107, 0.384606, -0.593362, -0, 0.83914, 0.543915, 0.707107, -0.384606, 0.593362, 0, 5, 0)
+light_color = Color(1, 0.95, 0.85, 1)
+light_energy = 1.1
+shadow_enabled = true
+
+[node name="RoomFill" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 0, 2.7, -1.5)
+light_energy = 0.8
+omni_range = 9.0
+
+[node name="Room" type="Node3D" parent="."]
+
+[node name="Floor" type="MeshInstance3D" parent="Room"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 0, -0.05, -1.5)
+mesh = SubResource("Box_Floor")
+
+[node name="Ceiling" type="MeshInstance3D" parent="Room"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 0, 3.05, -1.5)
+mesh = SubResource("Box_Ceiling")
+
+[node name="WallLeftLow" type="MeshInstance3D" parent="Room"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, -4.5, 0.6, -1.5)
+mesh = SubResource("Box_WallLeftLow")
+
+[node name="WallLeftHigh" type="MeshInstance3D" parent="Room"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, -4.5, 2.1, -1.5)
+mesh = SubResource("Box_WallLeftHigh")
+
+[node name="WallRightLow" type="MeshInstance3D" parent="Room"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 4.5, 0.6, -1.5)
+mesh = SubResource("Box_WallRightLow")
+
+[node name="WallRightHigh" type="MeshInstance3D" parent="Room"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 4.5, 2.1, -1.5)
+mesh = SubResource("Box_WallRightHigh")
+
+[node name="WallBackLow" type="MeshInstance3D" parent="Room"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 0, 0.6, -6)
+mesh = SubResource("Box_WallBackLow")
+
+[node name="WallBackHigh" type="MeshInstance3D" parent="Room"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 0, 2.1, -6)
+mesh = SubResource("Box_WallBackHigh")
+
+[node name="Window0" type="MeshInstance3D" parent="Room"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, -4.44, 1.85, -4.2)
+mesh = SubResource("Box_Window0")
+
+[node name="Window1" type="MeshInstance3D" parent="Room"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, -4.44, 1.85, -1.8)
+mesh = SubResource("Box_Window1")
+
+[node name="Window2" type="MeshInstance3D" parent="Room"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, -4.44, 1.85, 0.6)
+mesh = SubResource("Box_Window2")
+
+[node name="BoardFrame" type="MeshInstance3D" parent="Room"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 0, 1.75, -5.94)
+mesh = SubResource("Box_BoardFrame")
+
+[node name="Board" type="MeshInstance3D" parent="Room"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 0, 1.75, -5.9)
+mesh = SubResource("Box_Board")
+
+[node name="Furniture" type="Node3D" parent="."]
+
+[node name="DeskA1" parent="Furniture" instance=ExtResource("1_res")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, -0, 0, 2, -1.469, 0, -2)
+
+[node name="DeskA2" parent="Furniture" instance=ExtResource("1_res")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, -0, 0, 2, 0, 0, -2)
+
+[node name="DeskB1" parent="Furniture" instance=ExtResource("1_res")]
+transform = Transform3D(-2, 0, 2.44929e-16, 0, 2, 0, -2.44929e-16, 0, -2, 0, 0, -3.52)
+
+[node name="DeskB2" parent="Furniture" instance=ExtResource("1_res")]
+transform = Transform3D(-2, 0, 2.44929e-16, 0, 2, 0, -2.44929e-16, 0, -2, 1.469, 0, -3.52)
+
+[node name="Books" parent="Furniture" instance=ExtResource("2_res")]
+transform = Transform3D(1.87939, 0, 0.68404, 0, 2, 0, -0.68404, 0, 1.87939, -0.5, 0.77, -2.76)
+
+[node name="Laptop" parent="Furniture" instance=ExtResource("3_res")]
+transform = Transform3D(-1.96962, 0, -0.347296, 0, 2, 0, 0.347296, 0, -1.96962, 0.35, 0.77, -2.66)
+
+[node name="RowDesk00" parent="Furniture" instance=ExtResource("1_res")]
+transform = Transform3D(-2, 0, 2.44929e-16, 0, 2, 0, -2.44929e-16, 0, -2, -2.431, 0, -4.4)
+
+[node name="RowChair00a" parent="Furniture" instance=ExtResource("4_res")]
+transform = Transform3D(-2, 0, 2.44929e-16, 0, 2, 0, -2.44929e-16, 0, -2, -3.65, 0, -3.75)
+
+[node name="RowChair00b" parent="Furniture" instance=ExtResource("4_res")]
+transform = Transform3D(-2, 0, 2.44929e-16, 0, 2, 0, -2.44929e-16, 0, -2, -2.95, 0, -3.75)
+
+[node name="RowDesk01" parent="Furniture" instance=ExtResource("1_res")]
+transform = Transform3D(-2, 0, 2.44929e-16, 0, 2, 0, -2.44929e-16, 0, -2, 3.869, 0, -4.4)
+
+[node name="RowChair01a" parent="Furniture" instance=ExtResource("4_res")]
+transform = Transform3D(-2, 0, 2.44929e-16, 0, 2, 0, -2.44929e-16, 0, -2, 2.65, 0, -3.75)
+
+[node name="RowChair01b" parent="Furniture" instance=ExtResource("4_res")]
+transform = Transform3D(-2, 0, 2.44929e-16, 0, 2, 0, -2.44929e-16, 0, -2, 3.35, 0, -3.75)
+
+[node name="RowDesk10" parent="Furniture" instance=ExtResource("1_res")]
+transform = Transform3D(-2, 0, 2.44929e-16, 0, 2, 0, -2.44929e-16, 0, -2, -2.431, 0, -2.4)
+
+[node name="RowChair10a" parent="Furniture" instance=ExtResource("4_res")]
+transform = Transform3D(-2, 0, 2.44929e-16, 0, 2, 0, -2.44929e-16, 0, -2, -3.65, 0, -1.75)
+
+[node name="RowChair10b" parent="Furniture" instance=ExtResource("4_res")]
+transform = Transform3D(-2, 0, 2.44929e-16, 0, 2, 0, -2.44929e-16, 0, -2, -2.95, 0, -1.75)
+
+[node name="RowDesk11" parent="Furniture" instance=ExtResource("1_res")]
+transform = Transform3D(-2, 0, 2.44929e-16, 0, 2, 0, -2.44929e-16, 0, -2, 3.869, 0, -2.4)
+
+[node name="RowChair11a" parent="Furniture" instance=ExtResource("4_res")]
+transform = Transform3D(-2, 0, 2.44929e-16, 0, 2, 0, -2.44929e-16, 0, -2, 2.65, 0, -1.75)
+
+[node name="RowChair11b" parent="Furniture" instance=ExtResource("4_res")]
+transform = Transform3D(-2, 0, 2.44929e-16, 0, 2, 0, -2.44929e-16, 0, -2, 3.35, 0, -1.75)
+
+[node name="RowDesk20" parent="Furniture" instance=ExtResource("1_res")]
+transform = Transform3D(-2, 0, 2.44929e-16, 0, 2, 0, -2.44929e-16, 0, -2, -2.431, 0, -0.4)
+
+[node name="RowChair20a" parent="Furniture" instance=ExtResource("4_res")]
+transform = Transform3D(-2, 0, 2.44929e-16, 0, 2, 0, -2.44929e-16, 0, -2, -3.65, 0, 0.25)
+
+[node name="RowChair20b" parent="Furniture" instance=ExtResource("4_res")]
+transform = Transform3D(-2, 0, 2.44929e-16, 0, 2, 0, -2.44929e-16, 0, -2, -2.95, 0, 0.25)
+
+[node name="RowDesk21" parent="Furniture" instance=ExtResource("1_res")]
+transform = Transform3D(-2, 0, 2.44929e-16, 0, 2, 0, -2.44929e-16, 0, -2, 3.869, 0, -0.4)
+
+[node name="RowChair21a" parent="Furniture" instance=ExtResource("4_res")]
+transform = Transform3D(-2, 0, 2.44929e-16, 0, 2, 0, -2.44929e-16, 0, -2, 2.65, 0, 0.25)
+
+[node name="RowChair21b" parent="Furniture" instance=ExtResource("4_res")]
+transform = Transform3D(-2, 0, 2.44929e-16, 0, 2, 0, -2.44929e-16, 0, -2, 3.35, 0, 0.25)
+
+[node name="Bookcase" parent="Furniture" instance=ExtResource("5_res")]
+transform = Transform3D(1.22465e-16, 0, -2, 0, 2, 0, 2, 0, 1.22465e-16, 4.4, 0, -5.2)
+
+[node name="Trash" parent="Furniture" instance=ExtResource("6_res")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, -0, 0, 2, 3.9, 0, 1.6)
+
+[node name="Plant" parent="Furniture" instance=ExtResource("7_res")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, -0, 0, 2, -4.2, 0, -5.6)
+
+[node name="Positions" type="Node3D" parent="."]
+
+[node name="far_left" type="Marker3D" parent="Positions"]
+transform = Transform3D(0.422618, 0, 0.906308, 0, 1, 0, -0.906308, 0, 0.422618, -2, 0, -3)
+
+[node name="center_left" type="Marker3D" parent="Positions"]
+transform = Transform3D(0.984808, 0, 0.173648, 0, 1, 0, -0.173648, 0, 0.984808, -0.75, 0, -4)
+
+[node name="center" type="Marker3D" parent="Positions"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 0, 0, -4)
+
+[node name="center_right" type="Marker3D" parent="Positions"]
+transform = Transform3D(0.984808, 0, -0.173648, 0, 1, 0, 0.173648, 0, 0.984808, 0.75, 0, -4)
+
+[node name="far_right" type="Marker3D" parent="Positions"]
+transform = Transform3D(0.422618, 0, -0.906308, 0, 1, 0, 0.906308, 0, 0.422618, 2, 0, -3)
+
+[node name="MainCamera" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, -0, -0, 0.934649, 0.355573, 0, -0.355573, 0.934649, 0, 2.3, 1.4)
+current = true
+fov = 55.0

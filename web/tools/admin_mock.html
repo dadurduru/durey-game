@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Durey Yönetim</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../admin/admin.css">
+  <!-- YALNIZCA TEST: js/data.js yerine sahte veri katmanı -->
+  <script type="importmap">{"imports": {"../js/data.js": "./mock_data.js"}}</script>
+</head>
+<body>
+  <!-- Giriş -->
+  <section id="login-view" class="login" hidden>
+    <form id="login-form" class="card login-card" autocomplete="on">
+      <h1>Durey Yönetim Paneli</h1>
+      <p class="muted">Bölüm, diyalog, ses, resim ve karakter yönetimi</p>
+      <label>Kullanıcı adı <input id="login-user" name="username" autocomplete="username" required></label>
+      <label>Şifre <input id="login-pass" name="password" type="password" autocomplete="current-password" required></label>
+      <button class="btn primary" type="submit">Giriş yap</button>
+      <p id="login-error" class="error" role="alert"></p>
+    </form>
+  </section>
+
+  <!-- Uygulama -->
+  <section id="app-view" class="app" hidden>
+    <aside class="sidebar">
+      <div class="brand">Durey <span>Yönetim</span></div>
+      <nav>
+        <div class="nav-title">Bölümler</div>
+        <ul id="chapter-list" class="nav-list"></ul>
+        <form id="new-chapter-form" class="new-chapter">
+          <input id="new-chapter-id" placeholder="CH02_TENEFUS" pattern="CH[0-9]{2}_[A-Z0-9_]+" title="CH + 2 rakam + _ + BÜYÜK HARF (örn. CH02_TENEFUS)" required>
+          <input id="new-chapter-title" placeholder="Bölüm başlığı" required>
+          <button class="btn small" type="submit">+ Yeni bölüm</button>
+        </form>
+        <div class="nav-title">Kütüphane</div>
+        <ul class="nav-list">
+          <li><a href="#library" data-nav="library">Ortak kütüphane</a></li>
+        </ul>
+        <div class="nav-title">Hesap</div>
+        <ul class="nav-list">
+          <li><a href="#settings" data-nav="settings">Ayarlar</a></li>
+          <li><a href="../" target="_blank" rel="noopener">Oyunu aç ↗</a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-foot"><span id="who"></span> <button id="logout" class="link">Çıkış</button></div>
+    </aside>
+    <main id="main" class="main"></main>
+  </section>
+
+  <div id="toast" class="toast" role="status" hidden></div>
+  <script type="module" src="../admin/admin.js"></script>
+</body>
+</html>

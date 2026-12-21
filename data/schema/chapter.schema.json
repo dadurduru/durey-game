@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "durey/chapter/v1",
+  "title": "Durey bölüm dosyası (POC, sürüm 1)",
+  "description": "Kaynak: scenes/chapters/chapter_1_ablonu_poc.md bölüm 5. Oyun içi doğrulama scripts/core/chapter_validator.gd içinde, ID'lerin katalogda olup olmadığını da kontrol eder.",
+  "type": "object",
+  "required": ["schema_version", "chapter_id", "title", "scene_setup", "dialogue_nodes", "decision_node"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "chapter_id": { "type": "string", "pattern": "^CH[0-9]{2}_[A-Z0-9_]+$" },
+    "title": { "type": "string", "minLength": 1 },
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "target_audience": { "type": "string" },
+        "theme": { "type": "string" },
+        "target_skill": { "type": "string" }
+      }
+    },
+    "scene_setup": {
+      "type": "object",
+      "required": ["location", "background_asset", "initial_stats", "characters"],
+      "properties": {
+        "location": { "type": "string" },
+        "background_asset": { "type": "string", "description": "data/catalog/catalog.json > backgrounds içindeki ID" },
+        "ambient_audio": { "type": "string", "description": "data/catalog/catalog.json > audio içindeki ID" },
+        "initial_stats": {
+          "type": "object",
+          "description": "Anahtarlar data/stats.json içinde tanımlı olmalı",
+          "additionalProperties": { "type": "number" }
+        },
+        "characters": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["id", "name", "role", "position"],
+            "properties": {
+              "id": { "type": "string", "description": "catalog.json > characters içindeki ID" },
+              "name": { "type": "string" },
+              "role": { "type": "string" },
+              "position": { "enum": ["far_left", "center_left", "center", "center_right", "far_right"] }
+            }
+          }
+        }
+      }
+    },
+    "dialogue_nodes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "speaker", "text"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^N[0-9]{2}$" },
+          "speaker": { "type": "string", "description": "narrator ya da scene_setup.characters içindeki bir id" },
+          "emotion": { "type": "string", "description": "catalog.json > emotions listesinden" },
+          "text": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "decision_node": {
+      "type": "object",
+      "required": ["prompt", "choices"],
+      "properties": {
+        "prompt": { "type": "string" },
+        "choices": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "required": ["id", "label", "type", "stats_impact", "outcome_narrative", "feedback_note", "next_node"],
+            "properties": {
+              "id": { "type": "string", "pattern": "^OPT_[A-Z]$" },
+              "label": { "type": "string" },
+              "type": { "enum": ["passive", "aggressive", "assertive"] },
+              "stats_impact": { "type": "object", "additionalProperties": { "type": "number" } },
+              "outcome_narrative": { "type": "string" },
+              "feedback_note": { "type": "string" },
+              "next_node": { "type": "string", "description": "Sonraki bölümün chapter_id'si ya da dal kodu (örn. CH02_OVERLOAD)" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

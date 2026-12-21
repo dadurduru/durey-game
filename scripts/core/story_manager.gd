@@ -14,6 +14,39 @@ const DEFAULT_CHAPTERS: Array[String] = [
 var chapters: Array[ChapterData] = []
 var current_chapter_index: int = 0
 
+# --- JSON bölüm akışı (fabrika bandı POC) ---
+const CHAPTER_PLAYER_SCENE := "res://scenes/player/chapter_player.tscn"
+const FIRST_CHAPTER_ID := "CH01_GRUP_ODEVI"
+
+signal stats_changed(stats: Dictionary)
+
+## Oyun boyunca taşınan statlar. Boşsa bölüm kendi initial_stats değerleriyle başlar.
+var stats: Dictionary = {}
+## Bölümler arası hafıza: "CH01_GRUP_ODEVI.choice" -> "OPT_C" gibi.
+var flags: Dictionary = {}
+var current_chapter_id: String = FIRST_CHAPTER_ID
+
+
+func new_game() -> void:
+	stats.clear()
+	flags.clear()
+	play_chapter(FIRST_CHAPTER_ID)
+
+
+func play_chapter(chapter_id: String) -> void:
+	current_chapter_id = chapter_id
+	get_tree().change_scene_to_file(CHAPTER_PLAYER_SCENE)
+
+
+func set_stats(new_stats: Dictionary) -> void:
+	stats = new_stats.duplicate()
+	stats_changed.emit(stats)
+
+
+func record_choice(chapter_id: String, option_id: String, next_node: String) -> void:
+	flags["%s.choice" % chapter_id] = option_id
+	flags["%s.next" % chapter_id] = next_node
+
 
 func _ready() -> void:
 	_load_default_chapters()

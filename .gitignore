@@ -2,3 +2,18 @@
 .godot/
 /android/
 .DS_Store
+
+# Claude handoff (yerel oturum durumu)
+.claude/handoff/
+
+# Web
+web/node_modules/
+
+# Gizli bilgiler (asla commit/deploy edilmez)
+SUPABASE.MD
+*.env
+.env*
+web/.admin/
+
+# Yayın paketi (npm run build)
+dist/

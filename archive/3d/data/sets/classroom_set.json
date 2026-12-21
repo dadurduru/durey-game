@@ -1,0 +1,1285 @@
+{
+ "schema_version": 1,
+ "_note": "tools/gen_classroom_web.py tarafından üretilir; elle düzenlemeyin.",
+ "images": {
+  "ref": "res://assets/bizim_assets/sinif_ornek.jpeg"
+ },
+ "background": [
+  0.85,
+  0.9,
+  0.95
+ ],
+ "materials": {
+  "floor": {
+   "tile": {
+    "size": 0.6,
+    "color": "#e4dccd",
+    "line": "#cdc2ad",
+    "tiles": 1
+   }
+  },
+  "ceiling": {
+   "tile": {
+    "size": 0.6,
+    "color": "#eeece6",
+    "line": "#d3cec4",
+    "tiles": 1
+   }
+  },
+  "wall_low": {
+   "color": [
+    0.91,
+    0.8,
+    0.63
+   ]
+  },
+  "wall_high": {
+   "color": [
+    0.96,
+    0.91,
+    0.82
+   ]
+  },
+  "rail": {
+   "color": [
+    0.8,
+    0.66,
+    0.47
+   ]
+  }
+ },
+ "boxes": [
+  {
+   "name": "Floor",
+   "size": [
+    9.0,
+    0.1,
+    9.0
+   ],
+   "center": [
+    0,
+    -0.05,
+    -1.5
+   ],
+   "material": "floor",
+   "cast_shadow": false
+  },
+  {
+   "name": "Ceiling",
+   "size": [
+    9.0,
+    0.1,
+    9.0
+   ],
+   "center": [
+    0,
+    3.05,
+    -1.5
+   ],
+   "material": "ceiling",
+   "cast_shadow": false
+  },
+  {
+   "name": "WallLeftLow",
+   "size": [
+    0.1,
+    1.0,
+    9.0
+   ],
+   "center": [
+    -4.5,
+    0.5,
+    -1.5
+   ],
+   "material": "wall_low",
+   "cast_shadow": false
+  },
+  {
+   "name": "WallLeftHigh",
+   "size": [
+    0.1,
+    2.0,
+    9.0
+   ],
+   "center": [
+    -4.5,
+    2.0,
+    -1.5
+   ],
+   "material": "wall_high",
+   "cast_shadow": false
+  },
+  {
+   "name": "WallLeftRail",
+   "size": [
+    0.12,
+    0.04,
+    9.0
+   ],
+   "center": [
+    -4.5,
+    1.0,
+    -1.5
+   ],
+   "material": "rail",
+   "cast_shadow": false
+  },
+  {
+   "name": "WallRightLow",
+   "size": [
+    0.1,
+    1.0,
+    9.0
+   ],
+   "center": [
+    4.5,
+    0.5,
+    -1.5
+   ],
+   "material": "wall_low",
+   "cast_shadow": false
+  },
+  {
+   "name": "WallRightHigh",
+   "size": [
+    0.1,
+    2.0,
+    9.0
+   ],
+   "center": [
+    4.5,
+    2.0,
+    -1.5
+   ],
+   "material": "wall_high",
+   "cast_shadow": false
+  },
+  {
+   "name": "WallRightRail",
+   "size": [
+    0.12,
+    0.04,
+    9.0
+   ],
+   "center": [
+    4.5,
+    1.0,
+    -1.5
+   ],
+   "material": "rail",
+   "cast_shadow": false
+  },
+  {
+   "name": "WallBackLow",
+   "size": [
+    9.0,
+    1.0,
+    0.1
+   ],
+   "center": [
+    0,
+    0.5,
+    -6.0
+   ],
+   "material": "wall_low",
+   "cast_shadow": false
+  },
+  {
+   "name": "WallBackHigh",
+   "size": [
+    9.0,
+    2.0,
+    0.1
+   ],
+   "center": [
+    0,
+    2.0,
+    -6.0
+   ],
+   "material": "wall_high",
+   "cast_shadow": false
+  },
+  {
+   "name": "WallBackRail",
+   "size": [
+    9.0,
+    0.04,
+    0.12
+   ],
+   "center": [
+    0,
+    1.0,
+    -6.0
+   ],
+   "material": "rail",
+   "cast_shadow": false
+  },
+  {
+   "name": "Beam",
+   "size": [
+    9.0,
+    0.25,
+    0.35
+   ],
+   "center": [
+    0,
+    2.875,
+    -2.5
+   ],
+   "material": "wall_high",
+   "cast_shadow": true
+  }
+ ],
+ "decals": [
+  {
+   "name": "Blackboard",
+   "image": "ref",
+   "crop": [
+    340,
+    456,
+    680,
+    346
+   ],
+   "size": [
+    3.2,
+    1.63
+   ],
+   "pos": [
+    -0.6,
+    1.45,
+    -5.94
+   ],
+   "rot_y": 0,
+   "depth": 0.05,
+   "edge_color": [
+    0.55,
+    0.57,
+    0.58
+   ]
+  },
+  {
+   "name": "FrameIstiklal",
+   "image": "ref",
+   "crop": [
+    503,
+    279,
+    125,
+    170
+   ],
+   "size": [
+    0.45,
+    0.61
+   ],
+   "pos": [
+    -1.25,
+    2.6,
+    -5.94
+   ],
+   "rot_y": 0,
+   "depth": 0.03
+  },
+  {
+   "name": "FrameAtaturk",
+   "image": "ref",
+   "crop": [
+    647,
+    275,
+    117,
+    168
+   ],
+   "size": [
+    0.43,
+    0.62
+   ],
+   "pos": [
+    -0.6,
+    2.6,
+    -5.94
+   ],
+   "rot_y": 0,
+   "depth": 0.03
+  },
+  {
+   "name": "FrameHitabe",
+   "image": "ref",
+   "crop": [
+    781,
+    307,
+    108,
+    159
+   ],
+   "size": [
+    0.42,
+    0.62
+   ],
+   "pos": [
+    0.05,
+    2.6,
+    -5.94
+   ],
+   "rot_y": 0,
+   "depth": 0.03
+  },
+  {
+   "name": "CorkBoard",
+   "image": "ref",
+   "crop": [
+    0,
+    435,
+    290,
+    330
+   ],
+   "size": [
+    1.1,
+    1.25
+   ],
+   "pos": [
+    -3.15,
+    1.6,
+    -5.94
+   ],
+   "rot_y": 0,
+   "depth": 0.04
+  },
+  {
+   "name": "PosterSchedule",
+   "image": "ref",
+   "crop": [
+    1058,
+    513,
+    98,
+    81
+   ],
+   "size": [
+    0.42,
+    0.35
+   ],
+   "pos": [
+    1.35,
+    2.05,
+    -5.94
+   ],
+   "rot_y": 0,
+   "depth": 0.005,
+   "edge_color": [
+    0.9,
+    0.9,
+    0.9
+   ]
+  },
+  {
+   "name": "PosterClub",
+   "image": "ref",
+   "crop": [
+    1172,
+    503,
+    63,
+    95
+   ],
+   "size": [
+    0.3,
+    0.45
+   ],
+   "pos": [
+    1.85,
+    2.05,
+    -5.94
+   ],
+   "rot_y": 0,
+   "depth": 0.005,
+   "edge_color": [
+    0.9,
+    0.9,
+    0.9
+   ]
+  },
+  {
+   "name": "WindowA",
+   "image": "ref",
+   "crop": [
+    1557,
+    279,
+    456,
+    510
+   ],
+   "size": [
+    2.0,
+    2.15
+   ],
+   "pos": [
+    4.44,
+    1.85,
+    -3.85
+   ],
+   "rot_y": -90,
+   "depth": 0.05,
+   "emissive": 0.45,
+   "edge_color": [
+    0.85,
+    0.86,
+    0.86
+   ]
+  },
+  {
+   "name": "WindowB",
+   "image": "ref",
+   "crop": [
+    2176,
+    204,
+    537,
+    592
+   ],
+   "size": [
+    2.0,
+    2.15
+   ],
+   "pos": [
+    4.44,
+    1.85,
+    -1.15
+   ],
+   "rot_y": -90,
+   "depth": 0.05,
+   "emissive": 0.45,
+   "edge_color": [
+    0.85,
+    0.86,
+    0.86
+   ]
+  }
+ ],
+ "kits": [
+  {
+   "kit": "coat_hooks",
+   "pos": [
+    1.55,
+    1.55,
+    -5.93
+   ],
+   "rot_y": 0,
+   "name": "CoatHooks"
+  },
+  {
+   "kit": "locker",
+   "pos": [
+    2.75,
+    0,
+    -5.7
+   ],
+   "rot_y": 0,
+   "name": "Locker"
+  },
+  {
+   "kit": "potted_plant",
+   "pos": [
+    2.55,
+    1.55,
+    -5.7
+   ],
+   "rot_y": 0
+  },
+  {
+   "kit": "water_bottle",
+   "pos": [
+    2.95,
+    1.55,
+    -5.7
+   ],
+   "rot_y": 0
+  },
+  {
+   "kit": "trash_bin",
+   "pos": [
+    1.75,
+    0,
+    -5.65
+   ],
+   "rot_y": 0,
+   "name": "TrashBin"
+  },
+  {
+   "kit": "column",
+   "pos": [
+    4.32,
+    0,
+    -5.2
+   ],
+   "rot_y": 0,
+   "name": "Column0",
+   "params": {
+    "w": 0.35,
+    "h": 3.0,
+    "d": 0.4
+   }
+  },
+  {
+   "kit": "column",
+   "pos": [
+    4.32,
+    0,
+    -2.5
+   ],
+   "rot_y": 0,
+   "name": "Column1",
+   "params": {
+    "w": 0.35,
+    "h": 3.0,
+    "d": 0.4
+   }
+  },
+  {
+   "kit": "column",
+   "pos": [
+    4.32,
+    0,
+    0.2
+   ],
+   "rot_y": 0,
+   "name": "Column2",
+   "params": {
+    "w": 0.35,
+    "h": 3.0,
+    "d": 0.4
+   }
+  },
+  {
+   "kit": "radiator",
+   "pos": [
+    4.34,
+    0,
+    -3.85
+   ],
+   "rot_y": -90,
+   "name": "Radiator0",
+   "params": {
+    "width": 1.4
+   }
+  },
+  {
+   "kit": "radiator",
+   "pos": [
+    4.34,
+    0,
+    -1.15
+   ],
+   "rot_y": -90,
+   "name": "Radiator1",
+   "params": {
+    "width": 1.4
+   }
+  },
+  {
+   "kit": "curtain",
+   "pos": [
+    4.38,
+    0.75,
+    -2.95
+   ],
+   "rot_y": -90,
+   "name": "Curtain",
+   "params": {
+    "height": 2.2
+   }
+  },
+  {
+   "kit": "ceiling_light",
+   "pos": [
+    -1.8,
+    3.0,
+    -4.0
+   ],
+   "rot_y": 0,
+   "name": "CeilingLight0"
+  },
+  {
+   "kit": "ceiling_light",
+   "pos": [
+    1.8,
+    3.0,
+    -4.0
+   ],
+   "rot_y": 0,
+   "name": "CeilingLight1"
+  },
+  {
+   "kit": "ceiling_light",
+   "pos": [
+    -1.8,
+    3.0,
+    -0.8
+   ],
+   "rot_y": 0,
+   "name": "CeilingLight2"
+  },
+  {
+   "kit": "ceiling_light",
+   "pos": [
+    1.8,
+    3.0,
+    -0.8
+   ],
+   "rot_y": 0,
+   "name": "CeilingLight3"
+  },
+  {
+   "kit": "teacher_desk",
+   "pos": [
+    -3.0,
+    0,
+    -4.7
+   ],
+   "rot_y": 180,
+   "name": "TeacherDesk"
+  },
+  {
+   "kit": "school_chair",
+   "pos": [
+    -3.0,
+    0,
+    -5.3
+   ],
+   "rot_y": 0,
+   "name": "TeacherChair",
+   "params": {
+    "legs": "#7d2f37"
+   }
+  },
+  {
+   "kit": "book",
+   "pos": [
+    -2.7,
+    0.78,
+    -4.7
+   ],
+   "rot_y": 10,
+   "params": {
+    "color": "#2e7d4f"
+   }
+  },
+  {
+   "kit": "book",
+   "pos": [
+    -3.3,
+    0.78,
+    -4.6
+   ],
+   "rot_y": -5,
+   "params": {
+    "open": true
+   }
+  },
+  {
+   "kit": "school_desk",
+   "pos": [
+    0,
+    0,
+    -2.55
+   ],
+   "rot_y": 0,
+   "name": "MeetDeskFront",
+   "params": {
+    "legs": "blue"
+   }
+  },
+  {
+   "kit": "school_desk",
+   "pos": [
+    0,
+    0,
+    -3.05
+   ],
+   "rot_y": 180,
+   "name": "MeetDeskBack",
+   "params": {
+    "legs": "green"
+   }
+  },
+  {
+   "kit": "school_chair",
+   "pos": [
+    -0.3,
+    0,
+    -1.9
+   ],
+   "rot_y": 170,
+   "params": {
+    "legs": "blue"
+   }
+  },
+  {
+   "kit": "school_chair",
+   "pos": [
+    0.35,
+    0,
+    -1.95
+   ],
+   "rot_y": 195,
+   "params": {
+    "legs": "blue"
+   }
+  },
+  {
+   "kit": "school_chair",
+   "pos": [
+    0.0,
+    0,
+    -3.75
+   ],
+   "rot_y": 0,
+   "params": {
+    "legs": "green"
+   }
+  },
+  {
+   "kit": "book",
+   "pos": [
+    -0.3,
+    0.795,
+    -2.55
+   ],
+   "rot_y": 0,
+   "params": {
+    "open": true
+   }
+  },
+  {
+   "kit": "book",
+   "pos": [
+    0.35,
+    0.795,
+    -3.05
+   ],
+   "rot_y": 12,
+   "params": {
+    "color": "#c4512f"
+   }
+  },
+  {
+   "kit": "pencil_case",
+   "pos": [
+    0.1,
+    0.795,
+    -2.45
+   ],
+   "rot_y": 20,
+   "params": {
+    "color": "#8a5cc0"
+   }
+  },
+  {
+   "kit": "water_bottle",
+   "pos": [
+    0.52,
+    0.795,
+    -2.4
+   ],
+   "rot_y": 0
+  },
+  {
+   "kit": "backpack",
+   "pos": [
+    0.62,
+    0,
+    -1.75
+   ],
+   "rot_y": 200,
+   "params": {
+    "color": "#c25b6b"
+   }
+  },
+  {
+   "kit": "school_desk",
+   "pos": [
+    -2.9,
+    0,
+    -3.1
+   ],
+   "rot_y": 0,
+   "name": "RowDesk0",
+   "params": {
+    "legs": "blue"
+   }
+  },
+  {
+   "kit": "school_chair",
+   "pos": [
+    -3.1999999999999997,
+    0,
+    -2.68
+   ],
+   "rot_y": 180,
+   "params": {
+    "legs": "blue"
+   }
+  },
+  {
+   "kit": "school_chair",
+   "pos": [
+    -2.6,
+    0,
+    -2.68
+   ],
+   "rot_y": 180,
+   "params": {
+    "legs": "blue"
+   }
+  },
+  {
+   "kit": "book",
+   "pos": [
+    -3.1999999999999997,
+    0.795,
+    -3.1
+   ],
+   "rot_y": 0,
+   "params": {
+    "open": true,
+    "color": "#3e6fb0"
+   }
+  },
+  {
+   "kit": "school_desk",
+   "pos": [
+    -2.9,
+    0,
+    -1.5
+   ],
+   "rot_y": 0,
+   "name": "RowDesk1",
+   "params": {
+    "legs": "blue"
+   }
+  },
+  {
+   "kit": "school_chair",
+   "pos": [
+    -3.1999999999999997,
+    0,
+    -1.08
+   ],
+   "rot_y": 180,
+   "params": {
+    "legs": "blue"
+   }
+  },
+  {
+   "kit": "school_chair",
+   "pos": [
+    -2.6,
+    0,
+    -1.08
+   ],
+   "rot_y": 180,
+   "params": {
+    "legs": "blue"
+   }
+  },
+  {
+   "kit": "book",
+   "pos": [
+    -3.1999999999999997,
+    0.795,
+    -1.5
+   ],
+   "rot_y": 5,
+   "params": {
+    "open": false,
+    "color": "#c4512f"
+   }
+  },
+  {
+   "kit": "backpack",
+   "pos": [
+    -2.3499999999999996,
+    0,
+    -0.85
+   ],
+   "rot_y": 160,
+   "params": {
+    "color": "#2e7d4f"
+   }
+  },
+  {
+   "kit": "school_desk",
+   "pos": [
+    -2.9,
+    0,
+    0.1
+   ],
+   "rot_y": 0,
+   "name": "RowDesk2",
+   "params": {
+    "legs": "blue"
+   }
+  },
+  {
+   "kit": "school_chair",
+   "pos": [
+    -3.1999999999999997,
+    0,
+    0.52
+   ],
+   "rot_y": 180,
+   "params": {
+    "legs": "blue"
+   }
+  },
+  {
+   "kit": "school_chair",
+   "pos": [
+    -2.6,
+    0,
+    0.52
+   ],
+   "rot_y": 180,
+   "params": {
+    "legs": "blue"
+   }
+  },
+  {
+   "kit": "book",
+   "pos": [
+    -3.1999999999999997,
+    0.795,
+    0.1
+   ],
+   "rot_y": 10,
+   "params": {
+    "open": true,
+    "color": "#2e7d4f"
+   }
+  },
+  {
+   "kit": "pencil_case",
+   "pos": [
+    -2.65,
+    0.795,
+    0.15000000000000002
+   ],
+   "rot_y": 30,
+   "params": {
+    "color": "#3e6fb0"
+   }
+  },
+  {
+   "kit": "school_desk",
+   "pos": [
+    2.9,
+    0,
+    -4.3
+   ],
+   "rot_y": 0,
+   "name": "RowDesk3",
+   "params": {
+    "legs": "green"
+   }
+  },
+  {
+   "kit": "school_chair",
+   "pos": [
+    2.6,
+    0,
+    -3.88
+   ],
+   "rot_y": 180,
+   "params": {
+    "legs": "green"
+   }
+  },
+  {
+   "kit": "school_chair",
+   "pos": [
+    3.1999999999999997,
+    0,
+    -3.88
+   ],
+   "rot_y": 180,
+   "params": {
+    "legs": "green"
+   }
+  },
+  {
+   "kit": "book",
+   "pos": [
+    2.6,
+    0.795,
+    -4.3
+   ],
+   "rot_y": 15,
+   "params": {
+    "open": false,
+    "color": "#d9a23a"
+   }
+  },
+  {
+   "kit": "school_desk",
+   "pos": [
+    2.9,
+    0,
+    -2.7
+   ],
+   "rot_y": 0,
+   "name": "RowDesk4",
+   "params": {
+    "legs": "green"
+   }
+  },
+  {
+   "kit": "school_chair",
+   "pos": [
+    2.6,
+    0,
+    -2.2800000000000002
+   ],
+   "rot_y": 180,
+   "params": {
+    "legs": "green"
+   }
+  },
+  {
+   "kit": "school_chair",
+   "pos": [
+    3.1999999999999997,
+    0,
+    -2.2800000000000002
+   ],
+   "rot_y": 180,
+   "params": {
+    "legs": "green"
+   }
+  },
+  {
+   "kit": "book",
+   "pos": [
+    2.6,
+    0.795,
+    -2.7
+   ],
+   "rot_y": 20,
+   "params": {
+    "open": true,
+    "color": "#3e6fb0"
+   }
+  },
+  {
+   "kit": "backpack",
+   "pos": [
+    3.45,
+    0,
+    -2.0500000000000003
+   ],
+   "rot_y": 160,
+   "params": {
+    "color": "#c4512f"
+   }
+  },
+  {
+   "kit": "school_desk",
+   "pos": [
+    2.9,
+    0,
+    -1.1
+   ],
+   "rot_y": 0,
+   "name": "RowDesk5",
+   "params": {
+    "legs": "green"
+   }
+  },
+  {
+   "kit": "school_chair",
+   "pos": [
+    2.6,
+    0,
+    -0.6800000000000002
+   ],
+   "rot_y": 180,
+   "params": {
+    "legs": "green"
+   }
+  },
+  {
+   "kit": "school_chair",
+   "pos": [
+    3.1999999999999997,
+    0,
+    -0.6800000000000002
+   ],
+   "rot_y": 180,
+   "params": {
+    "legs": "green"
+   }
+  },
+  {
+   "kit": "book",
+   "pos": [
+    2.6,
+    0.795,
+    -1.1
+   ],
+   "rot_y": 25,
+   "params": {
+    "open": false,
+    "color": "#c4512f"
+   }
+  },
+  {
+   "kit": "pencil_case",
+   "pos": [
+    3.15,
+    0.795,
+    -1.05
+   ],
+   "rot_y": 30,
+   "params": {
+    "color": "#d9a23a"
+   }
+  },
+  {
+   "kit": "school_desk",
+   "pos": [
+    2.9,
+    0,
+    0.5
+   ],
+   "rot_y": 0,
+   "name": "RowDesk6",
+   "params": {
+    "legs": "green"
+   }
+  },
+  {
+   "kit": "school_chair",
+   "pos": [
+    2.6,
+    0,
+    0.9199999999999999
+   ],
+   "rot_y": 180,
+   "params": {
+    "legs": "green"
+   }
+  },
+  {
+   "kit": "school_chair",
+   "pos": [
+    3.1999999999999997,
+    0,
+    0.9199999999999999
+   ],
+   "rot_y": 180,
+   "params": {
+    "legs": "green"
+   }
+  },
+  {
+   "kit": "book",
+   "pos": [
+    2.6,
+    0.795,
+    0.5
+   ],
+   "rot_y": 30,
+   "params": {
+    "open": true,
+    "color": "#2e7d4f"
+   }
+  }
+ ],
+ "props": [],
+ "positions": {
+  "far_left": {
+   "pos": [
+    -1.15,
+    0,
+    -2.6
+   ],
+   "rot_y": 60
+  },
+  "center_left": {
+   "pos": [
+    -0.78,
+    0,
+    -3.55
+   ],
+   "rot_y": 25
+  },
+  "center": {
+   "pos": [
+    0.0,
+    0,
+    -3.62
+   ],
+   "rot_y": 0
+  },
+  "center_right": {
+   "pos": [
+    0.78,
+    0,
+    -3.55
+   ],
+   "rot_y": -25
+  },
+  "far_right": {
+   "pos": [
+    1.15,
+    0,
+    -2.6
+   ],
+   "rot_y": -60
+  }
+ },
+ "lights": [
+  {
+   "type": "directional",
+   "dir": [
+    -0.75,
+    -0.55,
+    -0.25
+   ],
+   "color": [
+    1,
+    0.95,
+    0.85
+   ],
+   "energy": 1.15
+  },
+  {
+   "type": "point",
+   "pos": [
+    0,
+    2.7,
+    -2.5
+   ],
+   "color": [
+    1,
+    0.98,
+    0.92
+   ],
+   "energy": 0.6,
+   "range": 10.0
+  },
+  {
+   "type": "ambient",
+   "color": [
+    1.0,
+    0.97,
+    0.9
+   ],
+   "energy": 1.0
+  }
+ ],
+ "camera": {
+  "eye": [
+   0.3,
+   2.0,
+   0.9
+  ],
+  "target": [
+   0.0,
+   0.6,
+   -3.4
+  ],
+  "fov": 50.0
+ }
+}

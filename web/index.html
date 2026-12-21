@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Durey</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-state="loading">
+  <div id="stage"></div>
+
+  <div id="ui">
+    <div id="stats" class="panel" hidden></div>
+    <button id="mute" class="btn" hidden></button>
+    <div id="title"></div>
+    <div id="nametag" hidden></div>
+
+    <div id="dialog" class="panel bottom" hidden>
+      <div id="speaker"></div>
+      <div id="text"></div>
+      <div class="hint">Devam etmek için tıkla ▸</div>
+    </div>
+
+    <div id="choice" class="panel bottom" hidden>
+      <div id="choice-prompt" class="panel-title"></div>
+      <div id="choice-list"></div>
+    </div>
+
+    <div id="feedback" class="panel bottom" hidden>
+      <div class="panel-title">Farkındalık Notu</div>
+      <div id="feedback-text"></div>
+      <div id="feedback-deltas"></div>
+      <button id="feedback-next" class="btn">Devam ▸</button>
+    </div>
+
+    <div id="end" class="panel bottom" hidden>
+      <div id="end-text"></div>
+      <div class="row">
+        <button id="end-reward" class="btn reward-btn">✈ Ödül: Kâğıt Uçak</button>
+        <button id="end-runner" class="btn reward-btn">🏃 Ödül: Koridor Koşusu</button>
+        <button id="end-next" class="btn" hidden>Sonraki bölüm ▸</button>
+        <button id="end-again" class="btn">Tekrar Oyna</button>
+      </div>
+    </div>
+
+    <div id="error" class="panel" hidden><pre id="error-text"></pre></div>
+    <div id="loading">Yükleniyor…</div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

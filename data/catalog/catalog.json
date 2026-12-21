@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "_note": "Asset yollarının yazılabileceği tek yer. Bölüm dosyaları yalnızca buradaki ID'leri kullanır.",
+  "backgrounds": {
+    "bg_classroom_afternoon": {
+      "label": "7/B Sınıfı - Öğle Arası",
+      "image": "res://assets/bizim_assets/sinif_ornek.jpeg",
+      "focus": "45% 60%",
+      "positions": {
+        "far_left": {
+          "x": 0.15,
+          "bottom": 0.0,
+          "height": 0.72,
+          "z": 2
+        },
+        "center_left": {
+          "x": 0.37,
+          "bottom": 0.04,
+          "height": 0.66,
+          "z": 1
+        },
+        "center": {
+          "x": 0.5,
+          "bottom": 0.04,
+          "height": 0.66,
+          "z": 1
+        },
+        "center_right": {
+          "x": 0.63,
+          "bottom": 0.04,
+          "height": 0.66,
+          "z": 1
+        },
+        "far_right": {
+          "x": 0.85,
+          "bottom": 0.0,
+          "height": 0.72,
+          "z": 2
+        }
+      },
+      "intro_sfx": "bell"
+    }
+  },
+  "audio": {
+    "amb_classroom_chatter_low": {
+      "label": "Sınıf uğultusu (Wikimedia, kamu malı)",
+      "path": "res://assets/sounds/wikimedia/ambient_classroom_mono.ogg",
+      "volume": 0.25
+    }
+  },
+  "characters": {
+    "player": {
+      "sprite": {
+        "image": "res://assets/bizim_assets/2d_ornek.jpeg",
+        "crop": [
+          79,
+          384,
+          152,
+          346
+        ]
+      },
+      "label": "Deniz / Oyuncu"
+    },
+    "kerem": {
+      "sprite": {
+        "image": "res://assets/bizim_assets/2d_ornek.jpeg",
+        "crop": [
+          234,
+          384,
+          131,
+          346
+        ]
+      }
+    },
+    "selin": {
+      "sprite": {
+        "image": "res://assets/bizim_assets/2d_ornek.jpeg",
+        "crop": [
+          378,
+          384,
+          122,
+          346
+        ]
+      }
+    },
+    "efe": {
+      "sprite": {
+        "image": "res://assets/bizim_assets/2d_ornek.jpeg",
+        "crop": [
+          514,
+          384,
+          125,
+          346
+        ]
+      }
+    },
+    "peer_girl": {
+      "sprite": {
+        "image": "res://assets/bizim_assets/2d_ornek.jpeg",
+        "crop": [
+          650,
+          394,
+          125,
+          336
+        ]
+      }
+    }
+  },
+  "speakers": {
+    "narrator": "Anlatıcı"
+  },
+  "emotions": [
+    "neutral",
+    "smug",
+    "laughing",
+    "tense",
+    "sad",
+    "happy",
+    "angry",
+    "surprised",
+    "scared"
+  ],
+  "_characters_note": "2D: karakter çizimleri assets/bizim_assets/2d_ornek.jpeg görselinden kesilir (crop = [x, y, genişlik, yükseklik] piksel, görsel 2720x1530). Kontrol: web/tools/sprites.html",
+  "sfx": {
+    "bell": {
+      "label": "Okul zili (bölüm açılışı)",
+      "path": "res://assets/sounds/wikimedia/old_school_bell_1.ogg",
+      "volume": 0.45,
+      "max_duration": 3.5,
+      "queue_until_unlock": true
+    },
+    "advance": {
+      "label": "Diyalog ilerleme",
+      "path": "res://assets/sounds/kenney_interface-sounds/tick_002.ogg",
+      "volume": 0.35
+    },
+    "choice_open": {
+      "label": "Karar sorusu açıldı",
+      "path": "res://assets/sounds/kenney_interface-sounds/question_002.ogg",
+      "volume": 0.6
+    },
+    "choice_hover": {
+      "label": "Seçenek üzerine gelme",
+      "path": "res://assets/sounds/kenney_ui-audio/rollover2.ogg",
+      "volume": 0.3
+    },
+    "choice_select": {
+      "label": "Seçim yapıldı",
+      "path": "res://assets/sounds/kenney_interface-sounds/confirmation_001.ogg",
+      "volume": 0.6
+    },
+    "stat_up": {
+      "label": "Stat olumlu değişti",
+      "path": "res://assets/sounds/kenney_interface-sounds/pluck_002.ogg",
+      "volume": 0.5
+    },
+    "stat_down": {
+      "label": "Stat olumsuz değişti",
+      "path": "res://assets/sounds/kenney_interface-sounds/drop_002.ogg",
+      "volume": 0.45
+    },
+    "feedback_open": {
+      "label": "Farkındalık notu",
+      "path": "res://assets/sounds/kenney_interface-sounds/maximize_006.ogg",
+      "volume": 0.55
+    },
+    "chapter_end": {
+      "label": "Bölüm sonu",
+      "path": "res://assets/sounds/kenney_music-jingles/jingles_PIZZI04.ogg",
+      "volume": 0.5
+    },
+    "click": {
+      "label": "Buton",
+      "path": "res://assets/sounds/kenney_interface-sounds/click_002.ogg",
+      "volume": 0.5
+    }
+  },
+  "_audio_note": "Sesler assets/sounds/ altında: Kenney (CC0) ve Wikimedia Commons (kamu malı, wikimedia/LICENSE.md). Efekti değiştirmek için yalnızca path'i değiştirin."
+}

@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="durey-game"
-run/main_scene="res://scenes/chapters/chapter_01_bedroom.tscn"
+run/main_scene="res://scenes/player/chapter_player.tscn"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
 

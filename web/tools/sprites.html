@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Karakter çizimleri</title>
+<link rel="icon" href="data:,">
+<style>
+  body { margin: 0; padding: 16px; font: 14px sans-serif; background: #444; color: #fff; }
+  .row { display: flex; gap: 16px; flex-wrap: wrap; align-items: flex-end; }
+  .cell { text-align: center; }
+  canvas { height: 380px; background: repeating-conic-gradient(#bbb 0 25%, #eee 0 50%) 0 0 / 20px 20px; display: block; }
+</style>
+</head>
+<body data-state="loading">
+<p>catalog.json içindeki her karakterin kesilmiş çizimi (dama deseni = saydam). Kontrol için: http://localhost:8080/web/tools/sprites.html</p>
+<div class="row" id="row"></div>
+<script type="module">
+import { loadImage, cutSprite } from "../js/stage2d.js";
+const cat = await (await fetch("../../data/catalog/catalog.json")).json();
+for (const [id, c] of Object.entries(cat.characters)) {
+  if (!c.sprite) continue;
+  const img = await loadImage(c.sprite.image);
+  const cv = cutSprite(img, c.sprite.crop, c.sprite);
+  const d = document.createElement("div");
+  d.className = "cell";
+  d.append(cv, id + " " + JSON.stringify(c.sprite.crop));
+  document.getElementById("row").appendChild(d);
+}
+document.body.dataset.state = "ready";
+</script>
+</body>
+</html>
