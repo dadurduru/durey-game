@@ -1,0 +1,311 @@
+README.md
+  s_25fc702693041f::t_7252338c0533d8 71-73,75-82,88-91
+  s_25fc702693041f::t_645ab218c33c49 20-30
+  s_25fc702693041f::t_4f2e3ce95e0f21 31-33,68-70
+  s_25fc702693041f::t_c70e27a2995e4e 74
+  s_25fc702693041f::t_6d1461b38ee0d0 83-87
+  s_25fc702693041f::t_b2d712efed1f14 92-94
+  s_25fc702693041f::t_1bf2a2de61aa62 34-67,95-97
+data/catalog/catalog.json
+  s_25fc702693041f::t_e05ed702d03d7e 1-38,40
+  s_25fc702693041f::t_4f243c0bcbef18 39
+  s_25fc702693041f::t_c399303f073adb 41-43
+  s_25fc702693041f::t_b22c67fb8d8662 44-179
+supabase/migrations/001_init.sql
+  s_25fc702693041f::t_5d5a4cd6c0fa92 1-348
+web/js/audio.js
+  s_25fc702693041f::t_ffa337a4fdad0f 1-108
+  s_25fc702693041f::t_bca47742826ce2 109-110
+supabase/migrations/002_admin.sql
+  s_25fc702693041f::t_a6d2846230da37 1-11
+web/js/data.js
+  s_25fc702693041f::t_970b8440c9b66c 1-124
+  s_25fc702693041f::t_e25bb5e8b56f80 125-127
+  s_25fc702693041f::t_2fd94e3d06f9df 128-130
+web/tools/check.mjs
+  s_25fc702693041f::t_1bf3e3ec74748b 1-64
+  s_25fc702693041f::t_2687d78d36e43b 65-67
+  s_25fc702693041f::t_d5922927d12c1d 68-84
+scripts/core/chapter_db.gd
+  s_25fc702693041f::t_c1ca16f92b394e 1-41,43-213
+  s_25fc702693041f::t_030f97534fa960 42
+web/css/style.css
+  s_25fc702693041f::t_7ba9d587bd031a 71-73
+  s_25fc702693041f::t_e9e124b644e5a9 1-70,74-127
+  s_25fc702693041f::t_30915e1695c706 128-130
+  s_25fc702693041f::t_e20972b4903e38 131-203
+web/js/minigame.js
+  s_0166ee919ff98a::t_99b67c8758e5d8 1-527
+  s_0166ee919ff98a::t_c7f23391b23a32 528-530
+  s_0166ee919ff98a::t_17c21b44f8781f 531-582
+data/stats.json
+  s_25fc702693041f::t_475fa0c5b7a69a 1-28
+supabase/migrations/003_grants.sql
+  s_25fc702693041f::t_40f462f527a677 1-18
+  s_25fc702693041f::t_d8898089d3dddd 19-21
+  s_25fc702693041f::t_7534937dce2bbe 22
+web/admin/admin.css
+  s_25fc702693041f::t_10589d4ade99ee 1-152
+CLAUDE.md
+  s_25fc702693041f::t_4ab1d0a7176e13 1-5
+web/tools/build.mjs
+  s_25fc702693041f::t_b5d48a798d71a8 1-48
+web/tools/test.mjs
+  s_25fc702693041f::t_9705751ed9e1fc 1-75
+  s_25fc702693041f::t_8647ad6733435b 76-78
+  s_25fc702693041f::t_4664468b2cfd01 79
+web/js/stage2d.js
+  s_25fc702693041f::t_83304b6abb7a06 1-145
+  s_25fc702693041f::t_61f5af58afebd4 146-148
+  s_25fc702693041f::t_d2787a33c7b5a4 149-152
+supabase/README.md
+  s_25fc702693041f::t_204ec643f195b6 1-19
+  s_25fc702693041f::t_593aa2ebd67a3f 20-22
+  s_25fc702693041f::t_82d657f4429075 23-25
+scripts/core/story_manager.gd
+  s_25fc702693041f::t_39647b49e7ed4a 17-49
+web/js/main.js
+  s_25fc702693041f::t_375f20b931a719 1-15
+  s_25fc702693041f::t_3d75f9c3bd7d71 16
+web/js/chapter_db.js
+  s_25fc702693041f::t_02922e44b4f916 45-46
+  s_25fc702693041f::t_6ed58f3b20d031 1-25,28-35,38-42,44,49-51,53,55-56,59-61,63,65,67,69,71,73-76,78,81-82,84,89,91-99,101-102,104,109,111-113,115,117-126,128,130-134,136,138-143,145
+  s_25fc702693041f::t_347f68ac4c0ddb 26-27
+  s_25fc702693041f::t_6bb596b29bada0 36-37
+  s_25fc702693041f::t_bfedc39c7de163 43
+  s_25fc702693041f::t_c7b1fa5479cfe3 47-48
+  s_25fc702693041f::t_c63ba0d9450248 52
+  s_25fc702693041f::t_138cec0f4de921 54
+  s_25fc702693041f::t_b91f37f75b00f9 57-58
+  s_25fc702693041f::t_a63bb72235830a 62
+  s_25fc702693041f::t_7a2a2d90f34139 64
+  s_25fc702693041f::t_c827aed9d9452d 66
+  s_25fc702693041f::t_19eff25fce57e1 68
+  s_25fc702693041f::t_3653d3a039af77 70
+  s_25fc702693041f::t_3ea2b6b9e206aa 72
+  s_25fc702693041f::t_614f4c0dbbfeb7 77
+  s_25fc702693041f::t_65c0b360b21aee 79-80
+  s_25fc702693041f::t_8491f3487f7cc8 83
+  s_25fc702693041f::t_5d48a0060966d9 85-88
+  s_25fc702693041f::t_408f459b972715 90
+  s_25fc702693041f::t_cf4e3017b87512 100
+  s_25fc702693041f::t_0d1d69d0413e12 103
+  s_25fc702693041f::t_7eb8885d861c13 105-108
+  s_25fc702693041f::t_5df8a31e4d41b1 110
+  s_25fc702693041f::t_75d534cf51d3cf 114
+  s_25fc702693041f::t_44fd3fa2690c30 116
+  s_25fc702693041f::t_b545040210c038 127
+  s_25fc702693041f::t_cd7ca4d24ef8c6 129
+  s_25fc702693041f::t_ef3d7639c171e3 135
+  s_25fc702693041f::t_4ce0ec48613c87 137
+  s_25fc702693041f::t_c792e018689906 144
+concepts_brief.md
+  s_9a531c24e39c64::t_be298b94e7807b 55
+  s_9a531c24e39c64::t_e5f19b3559f9d5 320
+  s_9a531c24e39c64::t_2d7f64e06fecd4 173-175,177
+  s_9a531c24e39c64::t_0435244e51ba57 1-7,9-54,56-77,85-99,102-139,141-172,176,178-180,182,187-192,195-206,208,210-217,220,222-223,228-233,237-265,270-276,278,296,299-303,307,309-314,316-319,321-329
+  s_9a531c24e39c64::t_492ad2984d23a0 140
+  s_9a531c24e39c64::t_141bd394ef4772 266-269
+  s_9a531c24e39c64::t_c171c886983a99 304-306,308
+  s_9a531c24e39c64::t_636fef8735b1d7 8
+  s_9a531c24e39c64::t_700e3d7067876a 181,183-186
+  s_9a531c24e39c64::t_6ab9ec331c0465 207,209
+  s_9a531c24e39c64::t_e4300d3f34daec 315
+  s_9a531c24e39c64::t_0d38e33124590a 330-331
+  s_9a531c24e39c64::t_8ad425335bad1e 234-236
+  s_9a531c24e39c64::t_80af53a452cda2 277,279-285,294-295,297-298
+  s_9a531c24e39c64::t_605d9846158908 100-101
+  s_9a531c24e39c64::t_b8fc78203e262b 224-227
+  s_9a531c24e39c64::t_30bc0c27f9b5dc 193-194
+  s_9a531c24e39c64::t_bc64af6c6450fd 78-84
+  s_9a531c24e39c64::t_1e2a9d6f5777c7 218-219,221
+  s_25fc702693041f::t_8d8b261e677f82 286-291
+  s_25fc702693041f::t_1e75fab5b4c34a 292-293
+tools/gen_classroom_set.py
+  s_25fc702693041f::t_4bbbaf4c6b1a13 1-182
+  s_25fc702693041f::t_3e8f1ef1b2e2c2 183
+  s_25fc702693041f::t_38a854cb17b07a 184-186
+  s_25fc702693041f::t_26bd390a121201 187-202
+web/admin/index.html
+  s_25fc702693041f::t_2dfd97e2bc7bfb 1-54
+web/js/player.js
+  s_25fc702693041f::t_8c04bf5c6ccc4d 66-73
+  s_25fc702693041f::t_f45dbf89c84b55 1,3,8-23,27,34-43,49-52,54-61,63,74-84,87-100,103-107,110-125,128-142,147-159,162-167,170-175,178-306,312,315,317,324,331-332,335,340-341,344,348-349,353,357
+  s_25fc702693041f::t_84dbdbffdb3ecf 143
+  s_25fc702693041f::t_e640f4f69b02c6 2
+  s_25fc702693041f::t_a6049562a126de 4-7
+  s_25fc702693041f::t_162ad56872e6d1 24-26
+  s_25fc702693041f::t_8a6c5b3e63ccf9 28-33
+  s_25fc702693041f::t_8f0bdc5844bc82 44-48
+  s_25fc702693041f::t_759f8ce708f500 53
+  s_25fc702693041f::t_a3a2ba7b9c85df 62
+  s_25fc702693041f::t_02017553f4e367 64-65
+  s_25fc702693041f::t_2c5ec60716357a 85-86
+  s_25fc702693041f::t_adc616a3cbb9ea 101-102
+  s_25fc702693041f::t_3372677a6d1a11 108-109
+  s_25fc702693041f::t_15d83f0e5d1a2d 126-127
+  s_25fc702693041f::t_b28540ec9427a3 144-146
+  s_25fc702693041f::t_b1ab4f10de58d8 160-161
+  s_25fc702693041f::t_9b69143f575cb0 168-169
+  s_25fc702693041f::t_13b228722c5e83 176-177
+  s_25fc702693041f::t_d3362c78170971 307-311
+  s_25fc702693041f::t_d747bbe6873bc2 313-314
+  s_25fc702693041f::t_74543c32293a84 316
+  s_25fc702693041f::t_3013de7ad90572 318-323
+  s_25fc702693041f::t_dd2a7f2e6f7bee 325-330
+  s_25fc702693041f::t_da33e1fdce121c 333-334
+  s_25fc702693041f::t_d401ab3252e2dc 336-339
+  s_25fc702693041f::t_0ee78b00cf2457 342-343
+  s_25fc702693041f::t_b0dff814b0203d 345-347
+  s_25fc702693041f::t_f2ede585fa5d1a 350-352
+  s_25fc702693041f::t_982b99ad4dbd05 354-356
+  s_25fc702693041f::t_7eced4a9dfc95d 358-360
+  s_25fc702693041f::t_e485030fffb7da 361-392
+web/tools/sprites.html
+  s_25fc702693041f::t_f87ddd739c56ef 1-32
+web/tools/mock_data.js
+  s_25fc702693041f::t_981dbd7951e271 1-140
+  s_25fc702693041f::t_44818d018a19da 141
+data/schema/chapter.schema.json
+  s_25fc702693041f::t_cde4123b5942da 1-88
+web/tools/shot.mjs
+  s_25fc702693041f::t_39a6e4c18b72f6 7-13,15,18,20-24,26-30,50-51,122
+  s_25fc702693041f::t_651b4c9427d626 117-121
+  s_25fc702693041f::t_71b75e6322eba4 1-6,14,16-17,19,25,31-49,52-116,123
+  s_25fc702693041f::t_581c2907423b38 124-126
+  s_25fc702693041f::t_82a6a32b6d6c5a 127-133
+web/index.html
+  s_25fc702693041f::t_555b39d5e8bbc5 1-6,8-47
+  s_25fc702693041f::t_0cdd64099944e5 7
+  s_25fc702693041f::t_141ccf5b4ea275 48-50
+  s_25fc702693041f::t_2f1d62221ffb64 51-53
+web/js/runner.js
+  s_0166ee919ff98a::t_a77cb169e859dc 1-555
+  s_0166ee919ff98a::t_6f91d4b7cb4a9d 556-557
+scripts/player/chapter_player.gd
+  s_25fc702693041f::t_2bfebef1fb68d5 253-259
+  s_25fc702693041f::t_315a973b2fd370 221-226
+  s_25fc702693041f::t_48408bfa905f69 1-220,227-252,260-564
+web/admin/admin.js
+  s_25fc702693041f::t_c0fdf69bf38d0a 1-1222
+  s_25fc702693041f::t_e75c56baabff08 1223-1225
+  s_25fc702693041f::t_ff4caa0a67eb2e 1226-1231
+web/tools/serve.mjs
+  s_25fc702693041f::t_c1852277f0814e 1-51
+archive/3d/data/sets/classroom_set.json
+  s_25fc702693041f::t_d678e0f019f3c3 1-1285
+archive/3d/tools/gen_classroom_web.py
+  s_a106d842017463::t_6b9c04b5c25e0f 1-155
+archive/3d/web/lineup.html
+  s_25fc702693041f::t_60fe10bb28d2bb 1-46
+archive/3d/web/props.js
+  s_25fc702693041f::t_fc60395316ba84 1-255
+archive/3d/web/stage.js
+  s_25fc702693041f::t_0753e220551665 1-285
+assets/kenney_mini-characters/License.txt
+  s_25fc702693041f::t_a30857fe11efba 1-28
+assets/sounds/kenney_impact-sounds/License.txt
+  s_25fc702693041f::t_74c2f317f68839 1-23
+assets/sounds/wikimedia/LICENSE.md
+  s_25fc702693041f::t_69fc778e9e9b21 1-8
+data/chapters/CH01_GRUP_ODEVI.json
+  s_25fc702693041f::t_63de98c5e78d91 1-150
+data/chapters/index.json
+  s_25fc702693041f::t_07f53d41e8d964 1-5
+scenes/chapters/chapter_1_ablonu_poc.md
+  s_25fc702693041f::t_8609ef8a5dc65f 1-230
+scenes/sets/classroom_set.tscn
+  s_25fc702693041f::t_0dbb6b48377ebf 1-285
+scripts/player/chapter_player.gd.uid
+  s_25fc702693041f::t_d382e170b08d6e 1
+tools/check_chapters.tscn
+  s_25fc702693041f::t_fedd73745b86d7 1-6
+web/js/config.js
+  s_25fc702693041f::t_c8d00d95a49e08 1-14
+web/package-lock.json
+  s_25fc702693041f::t_b0924488bd27c2 1-315
+.gitignore
+  s_25fc702693041f::t_13fb25dbbec2a2 5-19
+"assets/kenney_building-kit/Models/OBJ format/Textures/colormap.png.import"
+  s_25fc702693041f::t_bca076046a4993 6,8-9,15,19,27,41
+"assets/kenney_holiday-kit/Models/OBJ format/Textures/colormap.png.import"
+  s_25fc702693041f::t_e713c8c6d91897 6,8-9,15,19,27,41
+"assets/kenney_mini-arcade/Models/OBJ format/Textures/colormap.png.import"
+  s_25fc702693041f::t_2eea5678bbd23f 6,8-9,15,19,27,41
+"assets/kenney_mini-shop_2.1/Models/OBJ format/Textures/colormap.png.import"
+  s_25fc702693041f::t_d8cc0bcc5e16bc 6,8-9,15,19,27,41
+"assets/kenney_modular-buildings/Models/OBJ format/Textures/colormap.png.import"
+  s_25fc702693041f::t_4f1e6ca7887d03 6,8-9,15,19,27,41
+"assets/kenney_tower-defense-kit/Models/OBJ format/Textures/colormap.png.import"
+  s_25fc702693041f::t_8d19ef0740c018 6,8-9,15,19,27,41
+"assets/kenney_toy-car-kit/Models/OBJ format/Textures/colormap.png.import"
+  s_25fc702693041f::t_0198fb5e7a1e8c 6,8-9,15,19,27,41
+assets/sounds/kenney_interface-sounds/License.txt
+  s_25fc702693041f::t_9458eecc188d95 1-22
+assets/sounds/kenney_music-jingles/License.txt
+  s_25fc702693041f::t_68024866dd8216 1-21
+assets/sounds/kenney_ui-audio/License.txt
+  s_25fc702693041f::t_d8a62befa9e15e 1-21
+project.godot
+  s_25fc702693041f::t_0519ee670372ea 14
+scenes/player/chapter_player.tscn
+  s_25fc702693041f::t_b786878cc6ddb5 1-6
+scripts/core/chapter_db.gd.uid
+  s_25fc702693041f::t_eb714c30120a9a 1
+tools/check_chapters.gd
+  s_25fc702693041f::t_9ce97260e21a0d 1-85
+tools/check_chapters.gd.uid
+  s_25fc702693041f::t_f88b684c7fc9fc 1
+tools/screenshot.gd
+  s_25fc702693041f::t_7d6ee16b33dbbb 1-28
+tools/screenshot.tscn
+  s_25fc702693041f::t_f67b82f7e39448 1-6
+web/.surge/base.json
+  s_25fc702693041f::t_e07bb6b30a8266 1
+web/CNAME
+  s_25fc702693041f::t_893761fe5eca52 1
+web/package.json
+  s_25fc702693041f::t_232afe9b748ecb 1-18
+web/tools/admin_mock.html
+  s_25fc702693041f::t_d1cff4fa39fb69 1-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1cb9854c9ab7f0688d8d0e57091a449bbb0b4958",
+  "prompts": {},
+  "sessions": {
+    "s_0166ee919ff98a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1d781054-1527-4682-b1c7-dd715d05b838",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "UMIT KILIC <TCUMKILIC@turkcell.entp.tgc>"
+    },
+    "s_25fc702693041f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "20b36120-2bb9-4f24-b42d-e5fc6fc33739",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "UMIT KILIC <TCUMKILIC@turkcell.entp.tgc>"
+    },
+    "s_9a531c24e39c64": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2ae01261-afb3-4959-927c-81440afe7018",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "UMIT KILIC <TCUMKILIC@turkcell.entp.tgc>"
+    },
+    "s_a106d842017463": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "agent-a28aa525ccdee3558",
+        "model": "unknown"
+      },
+      "human_author": "UMIT KILIC <TCUMKILIC@turkcell.entp.tgc>"
+    }
+  }
+}
